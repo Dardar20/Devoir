@@ -71,7 +71,7 @@ export default function App() {
   }
   function supprimerFilm(id) {
     const index = films.findIndex((film) => film.id === id);
-    if (index === -1) return; // film introuvable : on ne fait rien
+    if (index === -1) return;
 
     setFilms([...films.slice(0, index), ...films.slice(index + 1)]);
     setFavoris(favoris.filter((f) => f !== id));
